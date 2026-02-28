@@ -2,3 +2,4 @@
     remote = myremote
 ['remote "myremote"']
     url = gs://dvc-gcp-learn-bucket
+    credentialpath = /Users/sachinsreekumar/Projects/IE 7374 Labs/DVC/gcp-learning-488801-7e7f7d5e94ef.json
